@@ -1,0 +1,4 @@
+# Third-party dependencies for NjQuintixLite
+# (all other modules used are Python standard library)
+numpy>=1.26.0
+pandas>=2.1.0

@@ -1,0 +1,10 @@
+# Secrets & local runtime state
+.env
+state/
+logs/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+# Downloaded OHLCV cache (re-fetched on demand; ~11 MB)
+data/
